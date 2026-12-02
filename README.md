@@ -29,8 +29,7 @@
 ## 岛上的数据
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=m1omoe&show_icons=true&bg_color=F7F3DF&title_color=794F27&text_color=725D42&icon_color=19C8B9&border_color=C4B89E&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=m1omoe&layout=compact&bg_color=F7F3DF&title_color=794F27&text_color=725D42&border_color=C4B89E&hide_border=true" alt="Top Languages" />
+  <img src="./assets/stats.svg" alt="GitHub Stats" width="680" />
 </p>
 
 <p align="center">

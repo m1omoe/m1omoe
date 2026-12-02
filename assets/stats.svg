@@ -1,0 +1,20 @@
+<svg width="680" height="210" viewBox="0 0 680 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="678" height="208" rx="20" fill="#F7F3DF" stroke="#C4B89E" stroke-width="2"/>
+  <circle cx="42" cy="42" r="10" fill="#19C8B9"/>
+  <text x="64" y="51" font-family="Nunito, 'Noto Sans SC', sans-serif" font-size="24" font-weight="900" fill="#794F27">GitHub Stats</text>
+  <text x="42" y="98" font-family="Nunito, 'Noto Sans SC', sans-serif" font-size="17" font-weight="600" fill="#725D42">公开仓库</text>
+  <text x="300" y="98" text-anchor="end" font-family="Nunito, sans-serif" font-size="19" font-weight="800" fill="#794F27">38</text>
+  <line x1="42" y1="112" x2="470" y2="112" stroke="#C4B89E" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="42" y="140" font-family="Nunito, 'Noto Sans SC', sans-serif" font-size="17" font-weight="600" fill="#725D42">Followers / Following</text>
+  <text x="300" y="140" text-anchor="end" font-family="Nunito, sans-serif" font-size="19" font-weight="800" fill="#794F27">3 / 6</text>
+  <line x1="42" y1="154" x2="470" y2="154" stroke="#C4B89E" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="42" y="182" font-family="Nunito, 'Noto Sans SC', sans-serif" font-size="17" font-weight="600" fill="#725D42">加入 GitHub</text>
+  <text x="300" y="182" text-anchor="end" font-family="Nunito, sans-serif" font-size="19" font-weight="800" fill="#794F27">2018</text>
+  <ellipse cx="575" cy="140" rx="72" ry="16" fill="#82D5BB"/>
+  <ellipse cx="575" cy="133" rx="52" ry="12" fill="#F7CD67"/>
+  <path d="M575 133 C572 112 571 98 576 84" stroke="#9A835A" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M576 84 C562 70 546 68 536 73 C548 78 562 83 576 84Z" fill="#6FBA2C"/>
+  <path d="M576 84 C578 68 588 60 600 57 C596 70 587 79 576 84Z" fill="#6FBA2C"/>
+  <path d="M576 84 C590 71 606 69 616 74 C604 79 590 83 576 84Z" fill="#8AC68A"/>
+  <text x="575" y="182" text-anchor="middle" font-family="Nunito, 'Noto Sans SC', sans-serif" font-size="14" font-weight="700" fill="#9F927D">数字为发布时快照</text>
+</svg>
